@@ -1,0 +1,13 @@
+.footer { background: var(--bg2); border-top: 1px solid var(--border); padding: 40px 0 0; }
+.inner { max-width: 1200px; margin: 0 auto; padding: 0 28px 32px; display: flex; gap: 40px; flex-wrap: wrap; }
+.brand { flex: 1; min-width: 180px; }
+.logo { font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; color: var(--accent); }
+.logo em { font-style: normal; color: var(--text); }
+.brand p  { font-size: 0.8rem; color: var(--text3); margin-top: 8px; }
+.links { display: flex; gap: 40px; flex-wrap: wrap; }
+.col { display: flex; flex-direction: column; gap: 8px; }
+.col h5 { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text3); margin-bottom: 4px; }
+.col a, .col span { font-size: 0.84rem; color: var(--text2); transition: var(--transition); }
+.col a:hover { color: var(--accent); }
+.bottom { border-top: 1px solid var(--border); padding: 16px 28px; max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; color: var(--text3); flex-wrap: wrap; gap: 8px; }
+@media(max-width:600px) { .inner { gap: 24px; } .links { gap: 24px; } }

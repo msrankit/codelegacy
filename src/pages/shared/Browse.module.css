@@ -1,0 +1,25 @@
+.page { min-height: calc(100vh - var(--navbar-height)); }
+.header { background: var(--bg2); border-bottom: 1px solid var(--border); padding: 36px 0 28px; }
+.header h1 { font-size: 2rem; font-weight: 800; margin-bottom: 6px; }
+.header p { color: var(--text2); font-size: 0.9rem; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; padding: 24px 0 0; align-items: center; }
+.searchInput { flex: 1; min-width: 200px; }
+.filters input, .filters select {
+  background: var(--bg2); border: 1.5px solid var(--border); border-radius: 10px;
+  padding: 10px 14px; font-size: 0.88rem; color: var(--text); outline: none; transition: var(--transition);
+}
+.filters input:focus, .filters select:focus { border-color: var(--accent); }
+.clearBtn { background: var(--red-light); color: var(--red); border: none; padding: 10px 16px; border-radius: 10px; font-size: 0.85rem; font-weight: 600; transition: var(--transition); }
+.clearBtn:hover { background: var(--red); color: #fff; }
+.resultMeta { padding: 16px 0 20px; font-size: 0.85rem; color: var(--text3); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; padding-bottom: 48px; }
+
+@media(max-width: 600px) {
+  .header { padding: 24px 0 18px; }
+  .header h1 { font-size: 1.5rem; }
+  .filters { gap: 8px; }
+  .filters select, .filters input { font-size: 0.82rem; padding: 9px 11px; }
+  .grid { grid-template-columns: 1fr 1fr; }
+}
+@media(max-width: 420px) { .grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,31 @@
+.card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 22px; display: flex; flex-direction: column; gap: 12px;
+  transition: var(--transition); position: relative; overflow: hidden;
+}
+.card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--accent), #6366f1);
+}
+.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); border-color: var(--accent); }
+.compact { padding: 16px; }
+
+.cardTop { display: flex; align-items: flex-start; justify-content: space-between; }
+.tagRow { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.saveBtn { background: none; border: none; font-size: 1.1rem; cursor: pointer; opacity: 0.5; transition: var(--transition); padding: 2px; }
+.saveBtn:hover, .saveBtn.saved { opacity: 1; }
+
+.title { font-size: 1.05rem; font-weight: 700; color: var(--text); line-height: 1.3; }
+.desc  { font-size: 0.84rem; color: var(--text2); line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+.techs { display: flex; flex-wrap: wrap; gap: 6px; }
+.moreTech { font-size: 0.75rem; color: var(--text3); padding: 3px 8px; background: var(--bg3); border-radius: 6px; }
+
+.cardFooter { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.meta { display: flex; flex-direction: column; gap: 2px; }
+.author { font-size: 0.78rem; color: var(--text3); }
+.author strong { color: var(--text2); font-weight: 600; }
+.year { font-size: 0.74rem; color: var(--text3); }
+
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }

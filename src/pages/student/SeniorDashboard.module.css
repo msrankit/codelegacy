@@ -1,0 +1,33 @@
+.pageTitle { font-size: 1.5rem; font-weight: 800; margin-bottom: 24px; }
+.subtitle { color: var(--text2); font-size: 0.88rem; margin-top: -18px; margin-bottom: 24px; }
+.statsGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin-bottom: 28px; }
+
+.alertBox { background: var(--amber-light); color: var(--amber); border: 1px solid var(--amber); border-radius: 10px; padding: 12px 16px; margin-bottom: 24px; font-size: 0.88rem; }
+
+.sectionHead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; flex-wrap: wrap; gap: 10px; }
+.sectionHead h3 { font-size: 1.1rem; font-weight: 700; }
+.cardGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+
+.tableWrap { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow: auto; box-shadow: var(--shadow-sm); }
+.table { width: 100%; border-collapse: collapse; min-width: 600px; }
+.table thead { background: var(--bg3); }
+.table th { padding: 12px 16px; text-align: left; font-size: 0.78rem; font-weight: 700; color: var(--text3); text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; }
+.table td { padding: 14px 16px; font-size: 0.86rem; border-top: 1px solid var(--border); }
+.table tr:hover td { background: var(--bg3); }
+.table td strong { color: var(--text); font-weight: 600; }
+
+.privacyList { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.privacyRow { display: flex; align-items: center; justify-content: space-between; padding: 18px 20px; border-bottom: 1px solid var(--border); gap: 16px; }
+.privacyRow:last-child { border-bottom: none; }
+.privacyInfo { flex: 1; }
+.privacyTitle { font-weight: 600; font-size: 0.92rem; margin-bottom: 4px; }
+.privacyDesc { font-size: 0.8rem; color: var(--text3); }
+.toggle { position: relative; width: 44px; height: 24px; background: var(--border); border-radius: 12px; border: none; cursor: pointer; transition: var(--transition); flex-shrink: 0; }
+.toggle::after { content: ''; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; background: #fff; border-radius: 50%; transition: var(--transition); box-shadow: 0 1px 4px rgba(0,0,0,0.2); }
+.toggleOn { background: var(--accent); }
+.toggleOn::after { left: 23px; }
+
+@media(max-width: 600px) {
+  .statsGrid { grid-template-columns: 1fr 1fr; }
+  .cardGrid { grid-template-columns: 1fr; }
+}

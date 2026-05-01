@@ -1,0 +1,42 @@
+.page { min-height: calc(100vh - var(--navbar-height)); display: flex; align-items: center; justify-content: center; padding: 32px 16px; background: var(--bg); }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 36px; width: 100%; max-width: 480px; box-shadow: var(--shadow-xl); }
+.cardHeader { text-align: center; margin-bottom: 24px; }
+.logo { font-family: var(--font-display); font-weight: 800; font-size: 1.4rem; color: var(--accent); margin-bottom: 16px; }
+.logo span { color: var(--text); }
+.cardHeader h2 { font-size: 1.6rem; margin-bottom: 6px; }
+.cardHeader p { color: var(--text2); font-size: 0.88rem; }
+
+.demoBar { background: var(--amber-light); border: 1px solid var(--amber); border-radius: 10px; padding: 10px 14px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 0.8rem; color: var(--amber); margin-bottom: 20px; font-weight: 600; }
+.demoBtn { background: var(--bg2); border: 1px solid var(--amber); border-radius: 6px; padding: 4px 10px; font-size: 0.78rem; font-weight: 600; color: var(--amber); transition: var(--transition); }
+.demoBtn:hover { background: var(--amber); color: #fff; }
+
+.roleTabs { display: flex; gap: 8px; background: var(--bg3); padding: 4px; border-radius: 12px; margin-bottom: 24px; }
+.roleTab { flex: 1; padding: 9px 6px; display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 0.8rem; font-weight: 600; background: none; border: none; color: var(--text3); border-radius: 9px; transition: var(--transition); }
+.roleTab span { font-size: 1.2rem; }
+.roleTab:hover { background: var(--bg2); color: var(--text); }
+.activeRole { background: var(--bg2) !important; color: var(--accent) !important; box-shadow: var(--shadow-sm); }
+
+.form { display: flex; flex-direction: column; gap: 16px; }
+.formGroup { display: flex; flex-direction: column; gap: 6px; }
+.formGroup label { font-size: 0.84rem; font-weight: 600; color: var(--text2); }
+.formGroup input, .formGroup select, .formGroup textarea {
+  background: var(--bg3); border: 1.5px solid var(--border); border-radius: 10px;
+  padding: 11px 14px; font-size: 0.9rem; color: var(--text); outline: none; transition: var(--transition); width: 100%;
+}
+.formGroup input:focus, .formGroup select:focus { border-color: var(--accent); background: var(--bg2); }
+.inputError { border-color: var(--red) !important; }
+.error { font-size: 0.78rem; color: var(--red); font-weight: 500; }
+.success { font-size: 0.78rem; color: var(--green); font-weight: 500; }
+.hint { font-weight: 400; color: var(--text3); margin-left: 6px; }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+.switchLink { text-align: center; margin-top: 20px; font-size: 0.85rem; color: var(--text3); }
+.switchLink a { color: var(--accent); font-weight: 600; }
+
+@media(max-width: 520px) {
+  .card { padding: 24px 18px; }
+  .grid2 { grid-template-columns: 1fr; }
+  .roleTabs { gap: 4px; }
+  .roleTab { font-size: 0.72rem; padding: 8px 4px; }
+}
